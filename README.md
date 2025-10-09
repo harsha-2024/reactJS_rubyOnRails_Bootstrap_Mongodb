@@ -25,7 +25,6 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
->>>>>>> 59e733a (backend files)
 =======
 # Getting Started with Create React App
 
@@ -97,4 +96,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
->>>>>>> 3abb681 (Initialize project using Create React App)
+(Initialize project using Create React App)
